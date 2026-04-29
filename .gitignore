@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- venv ---
+.venv/
+venv/
+
+# --- logs ---
+*.log
+logs/
+tmp/
+
+# --- env ---
+.env
+.env.*
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# --- data ---
+data/*
+!data/.gitkeep
+!data/sample/
+
+# --- outputs ---
+outputs/
+reports/
+checkpoints/
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.png
+*.jpeg
+*.pdf
+*.csv
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- editor ---
+.vscode/
+*.code-workspace
+.idea
+
+# --- others ---
+notebooks/
+references/

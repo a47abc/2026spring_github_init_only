@@ -1,0 +1,16 @@
+{
+  "name": "PyTorch GPU Environment",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "pytorch-gpu",
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}

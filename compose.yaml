@@ -1,0 +1,13 @@
+services:
+  pytorch-gpu:
+    build: .
+    volumes:
+      - .:/workspace  # 手元のコードをコンテナ内に同期
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all          # 搭載されているすべてのGPUを使用
+              capabilities: [gpu] # GPUとしての機能を要求
+    tty: true # コンテナをバックグラウンドで起動し続けるための設定
